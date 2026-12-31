@@ -1,1 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Learning Experience — Field Notebook</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/notebook.css') }}" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Personal Learning Experience Log</h1>
+        <p class="subtitle" id="dateRange">Loading dataset metadata…</p>
+      </div>
+      <div class="subtitle">Flask API · Live Filtered View</div>
+    </header>
 
+    <div class="controls">
+      <label>Category
+        <select id="catSelect"><option value="All">All categories</option></select>
+      </label>
+      <label>Week from
+        <input id="weekMin" class="week-input" type="number" min="1" max="26" value="1" />
+      </label>
+      <label>to
+        <input id="weekMax" class="week-input" type="number" min="1" max="26" value="26" />
+      </label>
+      <label>
+        <input id="excludeMarathon" type="checkbox" />
+        Exclude marathon sessions (&ge; 10 hrs)
+      </label>
+      <label class="search-label">Search tasks
+        <input id="searchInput" type="search" placeholder="e.g. air pollution, ESG…" />
+      </label>
+    </div>
+
+    <div class="kpis">
+      <div class="card">
+        <div class="kpi-label">Total Hours Logged</div>
+        <div class="kpi-val" id="kpiHours">—</div>
+        <div class="kpi-sub" id="kpiTimed">—</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Tasks Completed</div>
+        <div class="kpi-val" id="kpiTasks">—</div>
+        <div class="kpi-sub" id="kpiMedian">—</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Avg Enjoyment</div>
+        <div class="kpi-val" id="kpiEnjoy">—</div>
+        <div class="kpi-sub">out of 10</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Avg Stress</div>
+        <div class="kpi-val kpi-val--rust" id="kpiStress">—</div>
+        <div class="kpi-sub">out of 10</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Avg Satisfaction</div>
+        <div class="kpi-val kpi-val--accent" id="kpiSat">—</div>
+        <div class="kpi-sub">out of 10</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Total Hours by Task Category</h2>
+        <div class="chart-box"><canvas id="catChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h2>Weekly Hours &amp; Well-being Trend</h2>
+        <div class="chart-box"><canvas id="weekChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Energy Matrix: Stress vs. Enjoyment by Category</h2>
+        <div class="chart-box"><canvas id="quadChart"></canvas></div>
+        <div class="note">Bubble size represents total hours spent in each category.</div>
+      </div>
+      <div class="card">
+        <h2>Average Ratings by Category</h2>
+        <div class="chart-box"><canvas id="ratingChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Task Explorer</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Date</th>
+              <th>Wk</th>
+              <th>Category</th>
+              <th>Task</th>
+              <th>Hrs</th>
+              <th>Enjoy</th>
+              <th>Stress</th>
+              <th>Sat</th>
+            </tr>
+          </thead>
+          <tbody id="taskBody"></tbody>
+        </table>
+      </div>
+      <div class="note">Data audit note: <code>id=60</code> is missing timestamps (<code>se_hrs</code> blank), <code>id=55</code> is labeled <em>Uncategorized</em>, and <code>id=14</code> overnight wrap is already reconciled via <code>se_diff</code>.</div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>
