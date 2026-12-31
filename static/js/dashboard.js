@@ -11,11 +11,12 @@ let catChart, weekChart, quadChart, ratingChart;
 
 function buildQuery() {
       const params = new URLSearchParams({
-        category: document.getElementById('catSelect').value,
         week_min: document.getElementById('weekMin').value,
         week_max: document.getElementById('weekMax').value,
         exclude_marathon: document.getElementById('excludeMarathon').checked ? 'true' : 'false'
       });
+      const cat = document.getElementById('catSelect').value;
+      if (cat && cat !== 'All') params.set('category', cat);
       const q = document.getElementById('searchInput').value.trim();
       if (q) params.set('q', q);
       return params.toString();
