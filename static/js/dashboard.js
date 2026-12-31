@@ -10,16 +10,16 @@ const PALETTE = {
 let catChart, weekChart, quadChart, ratingChart;
 
 function buildQuery() {
-  const params = new URLSearchParams({
-    category: document.getElementById('catSelect').value,
-    week_min: document.getElementById('weekMin').value,
-    week_max: document.getElementById('weekMax').value,
-    exclude_marathon: document.getElementById('excludeMarathon').checked ? 'true' : 'false'
-  });
-  const q = document.getElementById('searchInput').value.trim();
-  if (q) params.set('q', q);
-  return params.toString();
-}
+      const params = new URLSearchParams({
+        category: document.getElementById('catSelect').value,
+        week_min: document.getElementById('weekMin').value,
+        week_max: document.getElementById('weekMax').value,
+        exclude_marathon: document.getElementById('excludeMarathon').checked ? 'true' : 'false'
+      });
+      const q = document.getElementById('searchInput').value.trim();
+      if (q) params.set('q', q);
+      return params.toString();
+    }
 
 async function initMeta() {
   const meta = await fetch('/api/meta').then(r => r.json());
