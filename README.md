@@ -3,7 +3,7 @@
 An interactive, data-driven web dashboard analyzing 26 weeks of personal learning experience data (209 total hours across 65 logged entries, `2025-06-29` to `2026-01-11`) from a 6-month internship. Built with a Flask JSON API backend, a decoupled `templates/` + `static/` frontend, and Chart.js visualizations styled with a tactile **Field Notebook** aesthetic.
 
 - **Live Demo:** [https://learning-experience-dashboard.onrender.com/](https://learning-experience-dashboard.onrender.com/)
-- **Companion App:** Flask API + Chart.js evolution of the original Streamlit build ([`dtec_final_personal_story`](https://github.com/nyeinminsoe/dtec_final_personal_story)).
+- **Companion App:** Flask API + Chart.js evolution of the original Streamlit build ([`Learning Experience Dashboard`](https://github.com/nyeinminsoe/learning-experience-dashboard)).
 
 ## Features
 
