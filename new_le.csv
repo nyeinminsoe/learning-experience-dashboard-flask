@@ -1,0 +1,66 @@
+id,date,week,tasks,task_cat,start,end,personal_enjoyment,stress_level,strasfactory_level,se_diff
+1,2025-06-29,1,Attend Orientiation Meeting,Admin & Onboarding,2025-06-29 20:30:00,2025-06-29 23:00:00,5,6,6,0 days 02:30:00
+2,2025-07-02,1,Sign and Send Non Disclosure Agreement and Personal Files,Admin & Onboarding,2025-07-02 20:30:00,2025-07-02 21:00:00,5,3,5,0 days 00:30:00
+3,2025-07-03,1,Attend Research Team Meeting,Research & Academic Operations,2025-07-03 20:00:00,2025-07-03 22:00:00,6,4,6,0 days 02:00:00
+4,2025-07-09,2,Watch Intro to Research Methodology by Ko Hector,Skill Acquisition & Courses,2025-07-09 13:00:00,2025-07-09 17:00:00,6,4,6,0 days 04:00:00
+5,2025-07-09,2,Wrote urban air pollution defination for air pollution research paper according to WHO and given links from Sayar Kaung,Academic Writing & Literature,2025-07-09 18:00:00,2025-07-09 23:00:00,7,4,7,0 days 05:00:00
+6,2025-07-10,2,Attend Research Team Meeting,Research & Academic Operations,2025-07-10 20:30:00,2025-07-10 22:00:00,6,4,6,0 days 01:30:00
+7,2025-07-19,3,Finished Introduction to Community Engagement Course from CSOA,Skill Acquisition & Courses,2025-07-19 13:00:00,2025-07-19 17:00:00,6,5,7,0 days 04:00:00
+8,2025-07-20,3,Wrote the defination of Urban Air pollution in Myanmar,Academic Writing & Literature,2025-07-20 17:30:00,2025-07-20 21:30:00,9,4,10,0 days 04:00:00
+9,2025-07-26,3,Attend Climate Change and Urban Development (CSUD) course 1st day,Skill Acquisition & Courses,2025-07-26 20:00:00,2025-07-26 22:00:00,7,5,9,0 days 02:00:00
+10,2025-07-27,4,"Attend CSUD course 2 nd day, attend weekly meeting",Skill Acquisition & Courses,2025-07-27 19:00:00,2025-07-27 22:00:00,7,4,8,0 days 03:00:00
+11,2025-07-28,4,Attend Environmental Conservation Day Webiner,Seminars & Knowledge Sharing,2025-07-28 10:30:00,2025-07-28 12:30:00,8,2,6,0 days 02:00:00
+12,2025-07-29,4,Finished working on script regarding the survey collection for urban air pollution research,Data Design & Analytics,2025-07-29 14:00:00,2025-07-29 17:00:00,6,4,6,0 days 03:00:00
+13,2025-07-31,4,Attend Research Team Meeting,Research & Academic Operations,2025-07-31 20:30:00,2025-07-31 22:00:00,6,3,6,0 days 01:30:00
+14,2025-08-02,4,Attend CSUD course 3rd day,Skill Acquisition & Courses,2025-08-02 19:00:00,2025-08-02 00:00:00,7,5,7,0 days 05:00:00
+15,2025-08-03,5,"Attend CSUD course 4th day, attend weekly meeting",Skill Acquisition & Courses,2025-08-03 19:00:00,2025-08-03 23:00:00,8,5,8,0 days 04:00:00
+16,2025-08-07,5,Attend Research Team Meeting,Research & Academic Operations,2025-08-07 20:30:00,2025-08-07 22:00:00,6,2,6,0 days 01:30:00
+17,2025-08-09,5,Attend CSUD course 5th day,Skill Acquisition & Courses,2025-08-09 19:00:00,2025-08-09 23:00:00,6,2,7,0 days 04:00:00
+18,2025-08-09,5,Finish Research Ethnic Online Training from The Global Health Network,Skill Acquisition & Courses,2025-08-09 09:00:00,2025-08-09 22:00:00,10,8,10,0 days 13:00:00
+19,2025-08-10,6,"Attend CSUD course 6th day, attend weekly meeting",Skill Acquisition & Courses,2025-08-10 19:00:00,2025-08-10 22:30:00,6,5,7,0 days 03:30:00
+20,2025-08-14,6,Attend weekly meeting,Research & Academic Operations,2025-08-14 20:00:00,2025-08-14 21:30:00,5,2,5,0 days 01:30:00
+21,2025-08-16,6,Attend CSUD course 7th day,Skill Acquisition & Courses,2025-08-16 19:00:00,2025-08-16 22:00:00,5,3,7,0 days 03:00:00
+22,2025-08-17,7,"Attend final day of CSUD course, attend weekly meeting",Skill Acquisition & Courses,2025-08-17 19:00:00,2025-08-17 22:30:00,7,4,6,0 days 03:30:00
+23,2025-08-20,7,Created a content script and visual for inviting doctors for interview in urban air pollution research,Communications & Advocacy,2025-08-20 14:00:00,2025-08-20 15:30:00,3,4,3,0 days 01:30:00
+24,2025-08-21,7,Attend Research team meeting,Research & Academic Operations,2025-08-21 20:30:00,2025-08-21 22:00:00,5,1,5,0 days 01:30:00
+25,2025-08-23,7,Moderated podcast regarding main finding in earthquake report,Communications & Advocacy,2025-08-23 20:00:00,2025-08-23 22:00:00,8,2,8,0 days 02:00:00
+26,2025-08-28,8,Attend Research team meeting,Research & Academic Operations,2025-08-28 20:30:00,2025-08-28 22:00:00,5,1,6,0 days 01:30:00
+27,2025-08-31,10,Do data Summary and basic analysis on excel for air pollution research,Data Design & Analytics,2025-08-31 17:00:00,2025-08-31 20:00:00,9,3,10,0 days 03:00:00
+28,2025-08-31,10,Took meeting notes for weekly meeting,Research & Academic Operations,2025-08-31 19:30:00,2025-08-31 22:00:00,5,4,6,0 days 02:30:00
+29,2025-09-04,10,"Attend research team meeting , Read the book given by Ma Ei Mon on research team meeting",Academic Writing & Literature,2025-09-04 10:00:00,2025-09-04 22:00:00,6,6,8,0 days 12:00:00
+30,2025-09-10,11,Attend the Monitering and Documentation training Session,Skill Acquisition & Courses,2025-09-10 20:00:00,2025-09-10 22:00:00,5,5,7,0 days 02:00:00
+31,2025-09-11,11,Read the book given by Ma Ei Mon and prepare the presentation for it,Academic Writing & Literature,2025-09-11 14:00:00,2025-09-11 16:00:00,6,6,7,0 days 02:00:00
+32,2025-09-17,12,Translate Expert Interview Research Questions into Myanmar,Academic Writing & Literature,2025-09-17 14:00:00,2025-09-17 17:00:00,5,5,8,0 days 03:00:00
+33,2025-09-19,12,Attend first Expert Interview for Air Pollution,Data Design & Analytics,2025-09-19 19:00:00,2025-09-19 21:30:00,8,7,10,0 days 02:30:00
+34,2025-09-24,13,Attended Webiner from Jue Jue's Safe Space regarding Faciliation,Seminars & Knowledge Sharing,2025-09-24 19:30:00,2025-09-24 21:00:00,5,4,5,0 days 01:30:00
+35,2025-09-26,13,Attended Expert Interview (3) and took notes for it,Data Design & Analytics,2025-09-26 19:00:00,2025-09-26 21:30:00,7,4,9,0 days 02:30:00
+36,2025-09-26,13,"Attend final interview evaluating the first 3 months (Jul, Aug, Sep)",Admin & Onboarding,2025-09-26 20:30:00,2025-09-26 22:00:00,5,4,7,0 days 01:30:00
+37,2025-09-28,14,Attend Weekly Meeting,Research & Academic Operations,2025-09-28 20:00:00,2025-09-28 22:00:00,5,1,5,0 days 02:00:00
+38,2025-09-28,14,Present about Chapter 3: Policy Analysis given by Ma Ei Mon,Seminars & Knowledge Sharing,2025-09-28 10:00:00,2025-09-28 22:00:00,4,6,8,0 days 12:00:00
+39,2025-09-28,14,Present about Jue Jue Space Webiner regarding Facilitation,Seminars & Knowledge Sharing,2025-09-28 19:00:00,2025-09-28 19:30:00,2,5,4,0 days 00:30:00
+40,2025-09-28,14,Present about past three months actions,Research & Academic Operations,2025-09-28 19:30:00,2025-09-28 20:00:00,5,5,4,0 days 00:30:00
+41,2025-10-07,15,Meet with Sayar Kaung for Update,Research & Academic Operations,2025-10-07 20:30:00,2025-10-07 21:30:00,7,3,8,0 days 01:00:00
+42,2025-10-08,15,Finished Trsnscription of Expert Interview 2,Data Design & Analytics,2025-10-08 13:00:00,2025-10-08 17:00:00,6,4,7,0 days 04:00:00
+43,2025-10-09,15,Attend Weekly Meeting,Research & Academic Operations,2025-10-09 20:00:00,2025-10-09 22:00:00,5,2,6,0 days 02:00:00
+44,2025-10-12,16,Finished Transcription of Expert Interview 3,Data Design & Analytics,2025-10-12 17:00:00,2025-10-12 22:00:00,6,3,8,0 days 05:00:00
+45,2025-10-16,16,Attend Weekly Research Meeting,Research & Academic Operations,2025-10-16 20:30:00,2025-10-16 22:00:00,5,1,6,0 days 01:30:00
+46,2025-10-19,16,"Finished Summarizing and taking out plot for survey questionaries 11, 12, 13, 15, 16",Data Design & Analytics,2025-10-19 10:00:00,2025-10-19 15:30:00,7,6,6,0 days 05:30:00
+47,2025-10-19,16,Attend Weekly Meeting,Research & Academic Operations,2025-10-19 20:00:00,2025-10-19 22:00:00,5,2,5,0 days 02:00:00
+48,2025-10-23,17,Finished Organizational Leadership and Management Part 3 Course from CSO Academy,Skill Acquisition & Courses,2025-10-23 14:00:00,2025-10-23 18:30:00,7,6,6,0 days 04:30:00
+49,2025-10-23,17,Add the Expert Interview Questionnaires under Section 4.3,Academic Writing & Literature,2025-10-23 13:00:00,2025-10-23 14:30:00,7,6,8,0 days 01:30:00
+50,2025-10-25,17,Attend Webinar: Global Climate Solutions Advocracy and Techonology,Seminars & Knowledge Sharing,2025-10-25 11:00:00,2025-10-25 13:00:00,8,7,10,0 days 02:00:00
+51,2025-11-02,18,"Attended Weekly Meeting, and Shared new about declining support about env protection by western countreis",Research & Academic Operations,2025-11-02 18:30:00,2025-11-02 22:00:00,6,5,6,0 days 03:30:00
+52,2025-11-07,19,Wrote Section 4.3 Community led adaptation plans for air pollution of urban air pollution researchWorked on Visualizations of Survey Questionarie,Academic Writing & Literature,2025-11-07 13:30:00,2025-11-07 18:30:00,7,6,9,0 days 05:00:00
+53,2025-11-09,19,"Wrote Meeting Notes, attended weekly meeting",Research & Academic Operations,2025-11-09 19:30:00,2025-11-09 22:30:00,5,3,6,0 days 03:00:00
+54,2025-11-13,20,"Attend Research Team meeting, learn about data summary, getting mean, median values",Research & Academic Operations,2025-11-13 20:30:00,2025-11-13 22:30:00,8,2,9,0 days 02:00:00
+55,2025-11-15,20,"Add Appendix part on research paper, and modified about how should the community lead initatives regarding air pollution",,2025-11-15 13:00:00,2025-11-15 16:00:00,6,4,6,0 days 03:00:00
+56,2025-11-16,21,"Attend weekly meeting, Create the cover page for Research Paper",Academic Writing & Literature,2025-11-16 16:00:00,2025-11-16 21:30:00,6,4,6,0 days 05:30:00
+57,2025-11-17,21,Finished graphic visual for Air Pollution & Health Impact In Myanmar,Communications & Advocacy,2025-11-17 20:00:00,2025-11-17 23:30:00,8,7,6,0 days 03:30:00
+58,2025-11-25,22,Submitted visual and posting material for the publication of  the research paper: INVESTIGATION ON HEALTH  IMPACT OF URBAN AIR POLLUTION AND RESLIENCE IN YANGON'S VULNERABLE COMMUNITIES,Communications & Advocacy,2025-11-25 10:00:00,2025-11-25 10:30:00,7,8,6,0 days 00:30:00
+59,2025-11-26,22,"Attend the webiner, water managemrnt from Environmental Law Institute",Seminars & Knowledge Sharing,2025-11-26 18:30:00,2025-11-26 23:00:00,8,6,10,0 days 04:30:00
+60,,23,Attend Weekly Meeting,Seminars & Knowledge Sharing,,,5,2,5,
+61,2025-11-30,23,Presentation about the Water Management Webiner from Environmental Law Institute,Seminars & Knowledge Sharing,2025-11-30 21:00:00,2025-11-30 22:00:00,7,6,8,0 days 01:00:00
+62,2025-12-08,23,"Wrote Email to send to Ko Hector, Phone Zay, and Zin Mon",Research & Academic Operations,2025-12-08 11:00:00,2025-12-08 14:00:00,8,4,9,0 days 03:00:00
+63,2025-12-11,24,Finished A Guide to ESG Performance Measurement from Alison,Skill Acquisition & Courses,2025-12-11 06:00:00,2025-12-11 21:00:00,7,7,9,0 days 15:00:00
+64,2025-12-23,25,"Attend the final interview evaluating second 3 months (Oct, Nov, Dec)",Admin & Onboarding,2025-12-23 20:30:00,2025-12-23 21:30:00,6,5,6,0 days 01:00:00
+65,2026-01-11,26,Give final presentation,Research & Academic Operations,2026-01-11 20:00:00,2026-01-11 21:30:00,6,4,7,0 days 01:30:00
