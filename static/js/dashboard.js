@@ -22,20 +22,27 @@ function buildQuery() {
       return params.toString();
     }
 
-async function initMeta() {
-  const meta = await fetch('/api/meta').then(r => r.json());
-  document.getElementById('dateRange').textContent =
-    `${meta.date_min} to ${meta.date_max} · Weeks ${meta.week_min}–${meta.week_max}`;
-  const sel = document.getElementById('catSelect');
-  meta.categories.forEach(c => {
-    const opt = document.createElement('option');
-    opt.value = c;
-    opt.textContent = c;
-    sel.appendChild(opt);
-  });
-  document.getElementById('weekMin').value = meta.week_min;
-  document.getElementById('weekMax').value = meta.week_max;
-}
+async function fetchJson(url) {
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`${url} -> HTTP ${res.status}`);
+      return res.json();
+    }
+
+    async function initMeta() {
+      const meta = await fetchJson('/api/meta');
+      document.getElementById('dateRange').textContent =
+        `${meta.date_min} to ${meta.date_max} · Weeks ${meta.week_min}–${meta.week_max}`;
+      const sel = document.getElementById('catSelect');
+      sel.innerHTML = '<option value="All">All categories</option>';
+      const uniqueCats = [...new Set(meta.categories)].filter(c => c && c !== 'All');
+      uniqueCats.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c; opt.textContent = c;
+        sel.appendChild(opt);
+      });
+      document.getElementById('weekMin').value = meta.week_min;
+      document.getElementById('weekMax').value = meta.week_max;
+    }
 
 function destroyCharts() {
   [catChart, weekChart, quadChart, ratingChart].forEach(c => c && c.destroy());
