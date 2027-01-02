@@ -9,6 +9,12 @@ app = Flask(__name__)
 DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "new_le.csv")
 
 
+def _safe_round(val: float, digits: int = 2, default: float = 0.0) -> float:
+    if val is None or pd.isna(val):
+        return default
+    return round(float(val), digits)
+
+
 def load_data() -> pd.DataFrame:
     df = pd.read_csv(DATA_PATH)
 
@@ -22,6 +28,8 @@ def load_data() -> pd.DataFrame:
     # Clean labels for display
     df["task_cat"] = df["task_cat"].fillna("Uncategorized").astype(str).str.strip()
     df["satisfaction_level"] = df["strasfactory_level"]
+    for col in ("personal_enjoyment", "stress_level", "satisfaction_level"):
+        df[col] = pd.to_numeric(df[col], errors="coerce")
     df["start_hour"] = df["start_dt"].dt.hour
     df["day_of_week"] = df["date_dt"].dt.day_name()
     df["date_str"] = df["date_dt"].dt.strftime("%Y-%m-%d").fillna("Missing")
@@ -75,14 +83,14 @@ def api_summary():
 
     return jsonify(
         {
-            "total_hours": round(float(valid_hrs.sum()), 1) if len(valid_hrs) else 0.0,
+            "total_hours": _safe_round(valid_hrs.sum(), 1) if len(valid_hrs) else 0.0,
             "task_count": int(len(df)),
             "timed_count": int(len(valid_hrs)),
-            "median_hours": round(float(valid_hrs.median()), 2) if len(valid_hrs) else 0.0,
-            "avg_hours": round(float(valid_hrs.mean()), 2) if len(valid_hrs) else 0.0,
-            "avg_enjoyment": round(float(df["personal_enjoyment"].mean()), 2) if len(df) else 0.0,
-            "avg_stress": round(float(df["stress_level"].mean()), 2) if len(df) else 0.0,
-            "avg_satisfaction": round(float(df["satisfaction_level"].mean()), 2) if len(df) else 0.0,
+            "median_hours": _safe_round(valid_hrs.median(), 2) if len(valid_hrs) else 0.0,
+            "avg_hours": _safe_round(valid_hrs.mean(), 2) if len(valid_hrs) else 0.0,
+            "avg_enjoyment": _safe_round(df["personal_enjoyment"].mean(), 2) if len(df) else 0.0,
+            "avg_stress": _safe_round(df["stress_level"].mean(), 2) if len(df) else 0.0,
+            "avg_satisfaction": _safe_round(df["satisfaction_level"].mean(), 2) if len(df) else 0.0,
         }
     )
 
@@ -153,7 +161,7 @@ def api_tasks():
     ]
     out = df[cols].copy()
     out["se_hrs"] = out["se_hrs"].round(2)
-    out = out.where(pd.notnull(out), None)
+    out = out.astype(object).where(pd.notna(out), None)
     return jsonify(out.sort_values("id", ascending=False).to_dict(orient="records"))
 
 
